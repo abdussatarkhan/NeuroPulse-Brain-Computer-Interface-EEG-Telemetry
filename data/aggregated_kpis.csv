@@ -1,0 +1,6 @@
+entity_type,total_records,mean_spectral_power_uv2,p95_fatigue_index,anomaly_count
+Alpha Rhythm (8-12Hz),234,54.04,103.36,23
+Beta Motor Waves (13-30Hz),248,53.51,109.69,19
+Theta Memory Band (4-7Hz),231,52.13,102.59,30
+Gamma Cognitive (30-80Hz),242,49.86,101.98,23
+Sensorimotor Rhythm (SMR),245,51.4,103.2,21
